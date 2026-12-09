@@ -1,3 +1,3 @@
 sources:
-  synapse-1.166.0.tar.gz: 359504c35ae1846f061438e7f4d9598ae631840f
-  rust-vendor.tar.xz: b035c0589593ff1ece764d26fd74efc6191f69c6
+  synapse-1.167.0.tar.gz: 63e266b8691a030e71e07047579bcf077cb451aa
+  rust-vendor-1.167.0.tar.xz: eb3cb3fbb8f6f1cd25c577fac0cf160c3d7f607a

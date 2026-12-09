@@ -3,14 +3,16 @@
 # Recreate the vendor archive after a version bump:
 #   tar xf synapse-VERSION.tar.gz && cd synapse-VERSION
 #   cargo vendor --locked vendor
-#   tar cJf rust-vendor.tar.xz vendor
-#   abb store synapse-VERSION.tar.gz rust-vendor.tar.xz
+#   tar cJf rust-vendor-VERSION.tar.xz vendor
+#   abb store synapse-VERSION.tar.gz rust-vendor-VERSION.tar.xz
+# The vendor filename includes the version because abb store refuses a
+# filename that is already in .abf.yml.
 
 Name:		synapse
-Version:	1.166.0
+Version:	1.167.0
 Release:	1
 Source0:	https://github.com/element-hq/synapse/archive/v%{version}/synapse-%{version}.tar.gz
-Source1:	rust-vendor.tar.xz
+Source1:	rust-vendor-%{version}.tar.xz
 Source2:	synapse.sysconfig
 Source3:	synapse.service
 Source4:	synapse-setup
